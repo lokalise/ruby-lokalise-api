@@ -18,5 +18,5 @@ group :development do
 
   gem 'simplecov', '~> 1.1'
   gem 'simplecov-lcov', '~> 0.8'
-  gem 'webmock', '~> 5.1'
+  gem 'webmock', '~> 6.0'
 end
